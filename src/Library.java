@@ -1,7 +1,3 @@
-package Library;
-
-
-import java.awt.print.Book;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -22,13 +18,8 @@ public class Library {
         books.add(new Book("Nutuk", "Mustafa Kemal Atatürk"));
     }
 
-    public void addBook(Book scanner) {
-        System.out.print("Kitap adı: ");
-        String title = scanner.nextLine();
-        System.out.print("Yazar adı: ");
-        String author = scanner.nextLine();
-        books.add(new Book(title, author));
-        System.out.println(" Kitap eklendi.");
+    public void addBook(Book book) {
+       books.add(book);
     }
 
     public void listBooks() {
