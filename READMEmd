@@ -1,0 +1,23 @@
+# Pratik: Kütüphane Yönetim Sistemi
+
+Bu proje, istenen **Kitap**, **Yazar**, **Kategori**, **Yayın Evi** ve **Kitap Ödünç Alma** varlıklarını içeren, JPA (Hibernate) ile tasarlanmış bir kütüphane yönetim sistemidir. Veritabanı olarak PostgreSQL kullanılmıştır.
+
+## Veritabanında Oluşan Tabloların Ekran Görüntüleri
+
+Aşağıdaki ekran görüntüleri, Hibernate'in Java Entity sınıflarımızdan otomatik olarak oluşturduğu tabloları ve yapılarını göstermektedir.
+
+### 1. Tüm Tabloların Listesi
+
+Toplam 6 tablo oluşmuştur: 5 temel varlık ve Many-to-Many ilişkisi için kullanılan 1 ara tablo.
+
+![Tüm Tabloların Listesi](images/Ekran%20görüntüsü%202025-10-17%20125644.png)
+
+### 2. Kitap (Books) Tablosunun Yapısı
+
+`Books` tablosunun detayları. `author_id` ve `publisher_id` sütunları, One-to-Many ilişkilerin başarıyla kurulduğunu kanıtlar.
+
+![Books Tablosunun Sütun Yapısı](images/Ekran%20görüntüsü%202025-10-17%20130317.png)
+
+---
+
+Bu adımı tamamladığınızda, projeniz tüm gereksinimleri karşılamış olacaktır. Tebrikler, çok iyi iş çıkardınız!
